@@ -1,0 +1,2 @@
+module MilestoneNotifier
+end

@@ -1,6 +1,4 @@
-module Azimux
-  module MilestoneNotifier
-    VERSION = "0.0.1".freeze
-    MINIMUM_RUBY_VERSION = ">= 3.4.0".freeze
-  end
+module MilestoneNotifier
+  VERSION = "0.0.1".freeze
+  MINIMUM_RUBY_VERSION = ">= 4.0.0".freeze
 end

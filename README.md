@@ -9,8 +9,8 @@ run `bin/console` for an interactive prompt.
 
 ## Installation
 
-Typical stuff: add `gem "azimux-milestone-notifier"` to your Gemfile or .gemspec file. Or even just
-`gem install azimux-milestone-notifier` if just playing with it directly in scripts.
+Typical stuff: add `gem "milestone-notifier"` to your Gemfile or .gemspec file. Or even just
+`gem install milestone-notifier` if just playing with it directly in scripts.
 
 ## Usage
 

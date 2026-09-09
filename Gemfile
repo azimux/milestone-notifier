@@ -1,7 +1,7 @@
 require_relative "version"
 
 source "https://rubygems.org"
-ruby Azimux::MilestoneNotifier::MINIMUM_RUBY_VERSION
+ruby MilestoneNotifier::MINIMUM_RUBY_VERSION
 
 gemspec
 
