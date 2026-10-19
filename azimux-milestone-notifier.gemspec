@@ -24,6 +24,8 @@ Gem::Specification.new do |spec|
   ]
 
   spec.add_dependency "foobara", ">= 0.6.2", "< 2.0.0"
+  spec.add_dependency "foobara-discord-api"
+  spec.add_dependency "foobara-ruby-gems-api"
 
   spec.require_paths = ["lib"]
   spec.metadata["rubygems_mfa_required"] = "true"
