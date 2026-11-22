@@ -10,3 +10,9 @@ Naming/FileName:
   inherit_mode:
     merge:
       - Exclude
+
+Style/StringConcatenation:
+  Enabled: false
+
+RSpec/AnyInstance:
+  Enabled: false

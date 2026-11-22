@@ -1,0 +1,238 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: https://rubygems.org/api/v1/gems/foobara-discord-api.json
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Content-Type:
+      - application/json
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Connection:
+      - keep-alive
+      Content-Length:
+      - '1298'
+      Content-Type:
+      - application/json; charset=utf-8
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Xss-Protection:
+      - '0'
+      X-Content-Type-Options:
+      - nosniff
+      X-Permitted-Cross-Domain-Policies:
+      - none
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
+      Cross-Origin-Opener-Policy:
+      - same-origin
+      Access-Control-Allow-Origin:
+      - "*"
+      Access-Control-Allow-Methods:
+      - GET
+      Access-Control-Max-Age:
+      - '1728000'
+      Cache-Control:
+      - max-age=60, public
+      X-Request-Id:
+      - 7581b28c-e44d-4090-810b-e40efcec8170
+      X-Runtime:
+      - '0.018418'
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+      X-Backend:
+      - F_Rails 44.230.243.172:443
+      Accept-Ranges:
+      - bytes
+      Date:
+      - Tue, 01 Dec 2026 19:22:59 GMT
+      Via:
+      - 1.1 varnish
+      Age:
+      - '9'
+      X-Served-By:
+      - cache-pao-kpao1770025-PAO
+      X-Cache:
+      - HIT
+      X-Cache-Hits:
+      - '1'
+      X-Timer:
+      - S1796152979.011851,VS0,VE1
+      Vary:
+      - Accept-Encoding
+      Server:
+      - RubyGems.org
+    body:
+      encoding: ASCII-8BIT
+      string: !binary |-
+        eyJuYW1lIjoiZm9vYmFyYS1kaXNjb3JkLWFwaSIsImRvd25sb2FkcyI6MzIyMiwidmVyc2lvbiI6IjAuMC4zIiwidmVyc2lvbl9jcmVhdGVkX2F0IjoiMjAyNi0xMC0wOVQxNjo1MzoxMi4xMjhaIiwidmVyc2lvbl9kb3dubG9hZHMiOjM0MCwicGxhdGZvcm0iOiJydWJ5IiwicnVieV9hYmkiOm51bGwsImF1dGhvcnMiOiJNaWxlcyBHZW9yZ2ksIE5pY29sw6FzIENhbXBvcyIsImluZm8iOiJBbiBlYXN5IHdheSB0byB1c2UgdGhlIERpc2NvcmQgQVBJIGFzIEZvb2JhcmEgY29tbWFuZHMiLCJsaWNlbnNlcyI6WyJNUEwtMi4wIl0sIm1ldGFkYXRhIjp7ImhvbWVwYWdlX3VyaSI6Imh0dHBzOi8vZ2l0aHViLmNvbS9mb29iYXJhL2Rpc2NvcmQtYXBpIiwiY2hhbmdlbG9nX3VyaSI6Imh0dHBzOi8vZ2l0aHViLmNvbS9mb29iYXJhL2Rpc2NvcmQtYXBpL2Jsb2IvbWFpbi9DSEFOR0VMT0cubWQiLCJzb3VyY2VfY29kZV91cmkiOiJodHRwczovL2dpdGh1Yi5jb20vZm9vYmFyYS9kaXNjb3JkLWFwaSIsInJ1YnlnZW1zX21mYV9yZXF1aXJlZCI6InRydWUifSwieWFua2VkIjpmYWxzZSwic2hhIjoiMjRhNWZmOTJiYjYxNWVkNmUxYmI5NWQ0ZmI5NTU5NTgxYjRmNjA2M2NkNGYzMmQwYzRlNTQyOTQ3OTM2YzVjMSIsInNwZWNfc2hhIjoiNjFlMDBlMDdjMmVhYWQxY2FlM2Q3NmY1Mzk1ZDA0YTZiYWQ2YTQ5MDNjNjM1MjBhMDM0NzZjNTU4MDgwY2Y1ZSIsInByb2plY3RfdXJpIjoiaHR0cHM6Ly9ydWJ5Z2Vtcy5vcmcvZ2Vtcy9mb29iYXJhLWRpc2NvcmQtYXBpIiwiZ2VtX3VyaSI6Imh0dHBzOi8vcnVieWdlbXMub3JnL2dlbXMvZm9vYmFyYS1kaXNjb3JkLWFwaS0wLjAuMy5nZW0iLCJob21lcGFnZV91cmkiOiJodHRwczovL2dpdGh1Yi5jb20vZm9vYmFyYS9kaXNjb3JkLWFwaSIsIndpa2lfdXJpIjpudWxsLCJkb2N1bWVudGF0aW9uX3VyaSI6bnVsbCwibWFpbGluZ19saXN0X3VyaSI6bnVsbCwic291cmNlX2NvZGVfdXJpIjoiaHR0cHM6Ly9naXRodWIuY29tL2Zvb2JhcmEvZGlzY29yZC1hcGkiLCJidWdfdHJhY2tlcl91cmkiOm51bGwsImNoYW5nZWxvZ191cmkiOiJodHRwczovL2dpdGh1Yi5jb20vZm9vYmFyYS9kaXNjb3JkLWFwaS9ibG9iL21haW4vQ0hBTkdFTE9HLm1kIiwiZnVuZGluZ191cmkiOm51bGwsImRlcGVuZGVuY2llcyI6eyJkZXZlbG9wbWVudCI6W10sInJ1bnRpbWUiOlt7Im5hbWUiOiJmb29iYXJhIiwicmVxdWlyZW1lbnRzIjoiPj0gMC42LjIsIDwgMi4wLjAifSx7Im5hbWUiOiJmb29iYXJhLWh0dHAtYXBpLWNvbW1hbmQiLCJyZXF1aXJlbWVudHMiOiI8IDIuMC4wIn1dfX0=
+  recorded_at: Tue, 01 Dec 2026 19:22:59 GMT
+- request:
+    method: get
+    uri: https://rubygems.org/api/v1/gems/foobara-discord-api.json
+    body:
+      encoding: US-ASCII
+      string: ''
+    headers:
+      Content-Type:
+      - application/json
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Connection:
+      - keep-alive
+      Content-Length:
+      - '1298'
+      Content-Type:
+      - application/json; charset=utf-8
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Xss-Protection:
+      - '0'
+      X-Content-Type-Options:
+      - nosniff
+      X-Permitted-Cross-Domain-Policies:
+      - none
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
+      Cross-Origin-Opener-Policy:
+      - same-origin
+      Access-Control-Allow-Origin:
+      - "*"
+      Access-Control-Allow-Methods:
+      - GET
+      Access-Control-Max-Age:
+      - '1728000'
+      Cache-Control:
+      - max-age=60, public
+      X-Request-Id:
+      - 7581b28c-e44d-4090-810b-e40efcec8170
+      X-Runtime:
+      - '0.018418'
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+      X-Backend:
+      - F_Rails 44.230.243.172:443
+      Accept-Ranges:
+      - bytes
+      Date:
+      - Tue, 01 Dec 2026 19:22:59 GMT
+      Via:
+      - 1.1 varnish
+      Age:
+      - '9'
+      X-Served-By:
+      - cache-pao-kpao1770080-PAO
+      X-Cache:
+      - HIT
+      X-Cache-Hits:
+      - '1'
+      X-Timer:
+      - S1796152979.053627,VS0,VE1
+      Vary:
+      - Accept-Encoding
+      Server:
+      - RubyGems.org
+    body:
+      encoding: ASCII-8BIT
+      string: !binary |-
+        eyJuYW1lIjoiZm9vYmFyYS1kaXNjb3JkLWFwaSIsImRvd25sb2FkcyI6MzIyMiwidmVyc2lvbiI6IjAuMC4zIiwidmVyc2lvbl9jcmVhdGVkX2F0IjoiMjAyNi0xMC0wOVQxNjo1MzoxMi4xMjhaIiwidmVyc2lvbl9kb3dubG9hZHMiOjM0MCwicGxhdGZvcm0iOiJydWJ5IiwicnVieV9hYmkiOm51bGwsImF1dGhvcnMiOiJNaWxlcyBHZW9yZ2ksIE5pY29sw6FzIENhbXBvcyIsImluZm8iOiJBbiBlYXN5IHdheSB0byB1c2UgdGhlIERpc2NvcmQgQVBJIGFzIEZvb2JhcmEgY29tbWFuZHMiLCJsaWNlbnNlcyI6WyJNUEwtMi4wIl0sIm1ldGFkYXRhIjp7ImhvbWVwYWdlX3VyaSI6Imh0dHBzOi8vZ2l0aHViLmNvbS9mb29iYXJhL2Rpc2NvcmQtYXBpIiwiY2hhbmdlbG9nX3VyaSI6Imh0dHBzOi8vZ2l0aHViLmNvbS9mb29iYXJhL2Rpc2NvcmQtYXBpL2Jsb2IvbWFpbi9DSEFOR0VMT0cubWQiLCJzb3VyY2VfY29kZV91cmkiOiJodHRwczovL2dpdGh1Yi5jb20vZm9vYmFyYS9kaXNjb3JkLWFwaSIsInJ1YnlnZW1zX21mYV9yZXF1aXJlZCI6InRydWUifSwieWFua2VkIjpmYWxzZSwic2hhIjoiMjRhNWZmOTJiYjYxNWVkNmUxYmI5NWQ0ZmI5NTU5NTgxYjRmNjA2M2NkNGYzMmQwYzRlNTQyOTQ3OTM2YzVjMSIsInNwZWNfc2hhIjoiNjFlMDBlMDdjMmVhYWQxY2FlM2Q3NmY1Mzk1ZDA0YTZiYWQ2YTQ5MDNjNjM1MjBhMDM0NzZjNTU4MDgwY2Y1ZSIsInByb2plY3RfdXJpIjoiaHR0cHM6Ly9ydWJ5Z2Vtcy5vcmcvZ2Vtcy9mb29iYXJhLWRpc2NvcmQtYXBpIiwiZ2VtX3VyaSI6Imh0dHBzOi8vcnVieWdlbXMub3JnL2dlbXMvZm9vYmFyYS1kaXNjb3JkLWFwaS0wLjAuMy5nZW0iLCJob21lcGFnZV91cmkiOiJodHRwczovL2dpdGh1Yi5jb20vZm9vYmFyYS9kaXNjb3JkLWFwaSIsIndpa2lfdXJpIjpudWxsLCJkb2N1bWVudGF0aW9uX3VyaSI6bnVsbCwibWFpbGluZ19saXN0X3VyaSI6bnVsbCwic291cmNlX2NvZGVfdXJpIjoiaHR0cHM6Ly9naXRodWIuY29tL2Zvb2JhcmEvZGlzY29yZC1hcGkiLCJidWdfdHJhY2tlcl91cmkiOm51bGwsImNoYW5nZWxvZ191cmkiOiJodHRwczovL2dpdGh1Yi5jb20vZm9vYmFyYS9kaXNjb3JkLWFwaS9ibG9iL21haW4vQ0hBTkdFTE9HLm1kIiwiZnVuZGluZ191cmkiOm51bGwsImRlcGVuZGVuY2llcyI6eyJkZXZlbG9wbWVudCI6W10sInJ1bnRpbWUiOlt7Im5hbWUiOiJmb29iYXJhIiwicmVxdWlyZW1lbnRzIjoiPj0gMC42LjIsIDwgMi4wLjAifSx7Im5hbWUiOiJmb29iYXJhLWh0dHAtYXBpLWNvbW1hbmQiLCJyZXF1aXJlbWVudHMiOiI8IDIuMC4wIn1dfX0=
+  recorded_at: Tue, 01 Dec 2026 19:22:59 GMT
+- request:
+    method: post
+    uri: https://discord.com/api/channels/<SCRUBBED_DISCORD_CHANNEL_ID>/messages
+    body:
+      encoding: UTF-8
+      string: '{"content":"Good news everybody! foobara-discord-api crossed 1,000
+        downloads!"}'
+    headers:
+      Content-Type:
+      - application/json
+      Authorization:
+      - Bot <SCRUBBED_DISCORD_API_TOKEN>
+      Accept-Encoding:
+      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      Accept:
+      - "*/*"
+      User-Agent:
+      - Ruby
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Tue, 01 Dec 2026 19:22:59 GMT
+      Content-Type:
+      - application/json
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - keep-alive
+      Server:
+      - cloudflare
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      X-Ratelimit-Bucket:
+      - 62df3a8bf3cb0dd93018dd80d06039f6
+      X-Ratelimit-Limit:
+      - '5'
+      X-Ratelimit-Remaining:
+      - '4'
+      X-Ratelimit-Reset:
+      - '1796152981'
+      X-Ratelimit-Reset-After:
+      - '1'
+      X-Discord-Features:
+      - chat
+      Vary:
+      - Accept-Encoding
+      Via:
+      - 1.1 google
+      Alt-Svc:
+      - h3=":443"; ma=86400
+      Cf-Cache-Status:
+      - DYNAMIC
+      Set-Cookie:
+      - "<SCRUBBED>"
+      Content-Security-Policy:
+      - frame-ancestors 'none'; default-src https://o64374.ingest.sentry.io; report-to
+        csp-sentry; report-uri https://o64374.ingest.sentry.io/api/5441894/security/?sentry_key=8fbbce30bf5244ec9429546beef21870&sentry_environment=stable
+      X-Content-Type-Options:
+      - nosniff
+      Report-To:
+      - '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=rMfqIBpA4RkwTZZz5h4BZiBBDkv2o0boSS2s1xOa7sZoLyMDZoQ806TGHRIaY7rbb5M%2BmGbore%2BJhgJqF5ftUNt2esnOpwA%2FWaiy3VyI%2Fu9IQyRtqSiLzRWztIsy"}]}'
+      Nel:
+      - '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}'
+      Reporting-Endpoints:
+      - csp-sentry="https://o64374.ingest.sentry.io/api/5441894/security/?sentry_key=8fbbce30bf5244ec9429546beef21870&sentry_environment=stable"
+      Cf-Ray:
+      - a63476b75ff7a43c-SJC
+    body:
+      encoding: ASCII-8BIT
+      string: '{"type":0,"content":"Good news everybody! foobara-discord-api crossed
+        1,000 downloads!","mentions":[],"mention_roles":[],"attachments":[],"embeds":[],"timestamp":"2026-12-01T19:22:59.231000+00:00","edited_timestamp":null,"flags":0,"components":[],"id":"1577404666398908527","channel_id":"<SCRUBBED_DISCORD_CHANNEL_ID>","author":{"id":"1544101931981742141","username":"Foobot","avatar":null,"discriminator":"9541","public_flags":0,"flags":0,"bot":true,"banner":null,"accent_color":null,"global_name":null,"avatar_decoration_data":null,"collectibles":null,"display_name_styles":null,"banner_color":null,"clan":null,"primary_guild":null},"pinned":false,"mention_everyone":false,"tts":false}
+
+        '
+  recorded_at: Tue, 01 Dec 2026 19:22:59 GMT
+recorded_with: VCR 6.4.1
