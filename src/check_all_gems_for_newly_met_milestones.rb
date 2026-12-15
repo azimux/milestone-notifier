@@ -1,4 +1,5 @@
 require "foobara/ruby_gems_api"
+require_relative "check_gem_for_newly_met_milestones"
 
 module MilestoneNotifier
   class CheckAllGemsForNewlyMetMilestone < Foobara::Command
@@ -8,19 +9,20 @@ module MilestoneNotifier
     ONE_HOUR = 60 * 60
 
     class Statistics
-      attr_accessor :processed_count, :skipped_count
+      attr_accessor :processed_count, :skipped_count, :failed, :success_count
 
       def initialize
         self.failed = {}
         self.success_count = self.processed_count = self.skipped_count = 0
       end
+
+      def failed_count = failed.size
     end
 
     result Statistics
 
     depends_on CheckGemForNewlyMetMilestones
-
-    depends_on_entities Types::TrackedGem
+    depends_on_entity Types::TrackedGem
 
     def execute
       each_tracked_gem do
@@ -52,10 +54,7 @@ module MilestoneNotifier
         statistics.success_count += 1
         tracked_gem.last_failed_at = nil
       rescue => e
-        # TODO: call a subcommand and make this command fail
         statistics.failed[tracked_gem] = e
-
-        tracked_gem.last_failed_at = Time.now
       end
     end
 
