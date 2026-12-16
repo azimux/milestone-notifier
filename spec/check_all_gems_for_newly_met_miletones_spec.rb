@@ -1,4 +1,4 @@
-RSpec.describe MilestoneNotifier::CheckAllGemsForNewlyMetMilestone do
+RSpec.describe MilestoneNotifier::CheckAllGemsForNewlyMetMilestones do
   before do
     Foobara.reset_alls
 

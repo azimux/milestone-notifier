@@ -2,7 +2,7 @@ require "foobara/ruby_gems_api"
 require_relative "check_gem_for_newly_met_milestones"
 
 module MilestoneNotifier
-  class CheckAllGemsForNewlyMetMilestone < Foobara::Command
+  class CheckAllGemsForNewlyMetMilestones < Foobara::Command
     description "For any gem that hasn't been checked in an hour or failed the last time we checked, " \
                 "get its current download count and notify if a milestone was crossed"
 
