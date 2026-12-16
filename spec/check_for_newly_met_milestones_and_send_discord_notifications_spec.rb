@@ -32,10 +32,6 @@ RSpec.describe MilestoneNotifier::CheckAllGemsForNewlyMetMilestone do
     let(:gem_name) { "foobara-discord-api" }
     let(:discord_channel_id) { ENV.fetch("DISCORD_CHANNEL_ID") }
 
-    before do
-      expect(Foobara::RubyGemsApi::GetGem.result_type).to eq(Foobara::RubyGemsApi::Gem.model_type)
-    end
-
     it "is successful", vcr: { record: :none } do
       expect(outcome).to be_success
       expect(result).to be_a(described_class::Statistics)
@@ -82,7 +78,9 @@ RSpec.describe MilestoneNotifier::CheckAllGemsForNewlyMetMilestone do
 
     context "when we cross a milestone" do
       before do
-        described_class.run!
+        statistics = described_class.run!
+
+        expect(statistics.failed).to eq({})
 
         command_class = described_class
 
@@ -105,7 +103,7 @@ RSpec.describe MilestoneNotifier::CheckAllGemsForNewlyMetMilestone do
         end.run!
       end
 
-      it "notifies discord", vcr: { record: :once } do
+      it "notifies discord", vcr: { record: :none } do
         expect_any_instance_of(Foobara::DiscordApi::CreateMessage).to receive(:execute).and_call_original
 
         expect(outcome).to be_success

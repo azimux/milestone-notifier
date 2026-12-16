@@ -23,9 +23,11 @@ module MilestoneNotifier
 
     def execute
       update_last_checked_at
+
       fetch_download_count
-      update_download_count
       notify_discord_of_milestone if milestone_crossed?
+      # What if we fail after this? We would send the notification twice. Not good!
+      update_download_count
       clear_last_failed_at
 
       nil
