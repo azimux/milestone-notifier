@@ -20,6 +20,7 @@ group :development do
 end
 
 group :development, :test do
+  gem "irb"
   gem "pry"
   gem "pry-byebug"
 end
