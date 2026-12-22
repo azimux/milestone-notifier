@@ -1,5 +1,5 @@
 module MilestoneNotifier
-  class NotifyMilestonesForGem < Foobara::Command
+  class SetupMilestoneNotificationsForGem < Foobara::Command
     description "Track gem and notify slack whenever it crosses a milestone. " \
                 "For now, a milestone is defined as the number of downloads increasing by a digit. " \
                 "So crossing 100, 1000, 10000, etc."

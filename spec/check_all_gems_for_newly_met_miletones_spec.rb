@@ -24,7 +24,7 @@ RSpec.describe MilestoneNotifier::CheckAllGemsForNewlyMetMilestones do
 
   context "when there's tracked gems" do
     let!(:tracked_gem) do
-      MilestoneNotifier::NotifyMilestonesForGem.run!(inputs)
+      MilestoneNotifier::SetupMilestoneNotificationsForGem.run!(inputs)
     end
     let(:inputs) do
       { gem_name:, discord_channel_id: }

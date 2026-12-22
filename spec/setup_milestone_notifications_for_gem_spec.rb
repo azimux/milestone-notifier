@@ -1,4 +1,4 @@
-RSpec.describe MilestoneNotifier::NotifyMilestonesForGem do
+RSpec.describe MilestoneNotifier::SetupMilestoneNotificationsForGem do
   before do
     Foobara.reset_alls
 
