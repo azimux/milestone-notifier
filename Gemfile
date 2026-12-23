@@ -5,7 +5,8 @@ ruby MilestoneNotifier::MINIMUM_RUBY_VERSION
 
 gemspec
 
-gem "foobara" # , path: "../../foobara/foobara"
+# gem "foobara", path: "../../foobara/foobara"
+# gem "foobara-resque-connector", path: "../../foobara/resque-connector"
 
 gem "foobara-dotenv-loader", "< 2.0.0"
 

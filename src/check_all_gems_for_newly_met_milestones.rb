@@ -21,7 +21,7 @@ module MilestoneNotifier
 
     result Statistics
 
-    depends_on CheckGemForNewlyMetMilestones
+    depends_on :CheckGemForNewlyMetMilestonesAsync
     depends_on_entity Types::TrackedGem
 
     def execute
@@ -63,7 +63,9 @@ module MilestoneNotifier
     end
 
     def check_gem_for_newly_met_milestones
-      run_subcommand!(CheckGemForNewlyMetMilestones, tracked_gem: gem_being_processed)
+      # Will this enqueue the job before we've committed the transaction??
+      # Not a problem here but would be elsewhere
+      run_subcommand!(CheckGemForNewlyMetMilestonesAsync, tracked_gem: gem_being_processed)
     end
   end
 end

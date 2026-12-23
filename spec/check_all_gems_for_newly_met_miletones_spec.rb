@@ -11,6 +11,15 @@ RSpec.describe MilestoneNotifier::CheckAllGemsForNewlyMetMilestones do
   let(:errors) { outcome.errors }
   let(:errors_hash) { outcome.errors_hash }
 
+  def run_job!(expect_failure: false)
+    worker = Resque::Worker.new(:general)
+
+    expect(worker.work_one_job).to be(true)
+    expect(Resque.size(:general)).to be(0)
+
+    expect(Resque::Failure.count).to be(expect_failure ? 1 : 0)
+  end
+
   context "when there's no tracked gems" do
     it "is successful" do
       expect(outcome).to be_success
@@ -42,9 +51,9 @@ RSpec.describe MilestoneNotifier::CheckAllGemsForNewlyMetMilestones do
       expect(result.processed_count).to be(1)
     end
 
-    context "when there's an unexpected error" do
+    context "when there's an unexpected error enqueuing the check" do
       before do
-        allow_any_instance_of(Foobara::RubyGemsApi::GetGem).to receive(:execute) { raise "kaboom!" }
+        allow_any_instance_of(MilestoneNotifier::CheckGemForNewlyMetMilestonesAsync).to receive(:execute) { raise "kaboom!" }
       end
 
       it "has the failure in the result", vcr: { record: :none } do
@@ -56,6 +65,26 @@ RSpec.describe MilestoneNotifier::CheckAllGemsForNewlyMetMilestones do
         expect(result.success_count).to be(0)
 
         expect(result.failed.values.first.message).to eq("kaboom!")
+      end
+    end
+
+    # TODO: move this to a spec for that command specifically
+    context "when the job runs and fails" do
+      before do
+        allow_any_instance_of(MilestoneNotifier::CheckGemForNewlyMetMilestones).to receive(:execute) { raise "kaboom!" }
+      end
+
+      it "runs the RecordFailedCheck", vcr: { record: :none } do
+        expect_any_instance_of(MilestoneNotifier::RecordFailedCheck).to receive(:execute).and_call_original
+
+        expect(outcome).to be_success
+        expect(result).to be_a(described_class::Statistics)
+
+        expect(result.processed_count).to be(1)
+        expect(result.failed_count).to be(0)
+        expect(result.success_count).to be(1)
+
+        run_job!(expect_failure: true)
       end
     end
 
@@ -81,6 +110,8 @@ RSpec.describe MilestoneNotifier::CheckAllGemsForNewlyMetMilestones do
         statistics = described_class.run!
 
         expect(statistics.failed).to eq({})
+
+        run_job!
 
         command_class = described_class
 
@@ -111,6 +142,8 @@ RSpec.describe MilestoneNotifier::CheckAllGemsForNewlyMetMilestones do
         expect(result.failed_count).to be(0)
         expect(result.success_count).to be(1)
         expect(result.processed_count).to be(1)
+
+        run_job!
       end
     end
   end

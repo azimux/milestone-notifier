@@ -23,8 +23,9 @@ Gem::Specification.new do |spec|
     "CHANGELOG.md"
   ]
 
-  spec.add_dependency "foobara", ">= 0.6.2", "< 2.0.0"
+  spec.add_dependency "foobara", ">= 0.8.3", "< 2.0.0"
   spec.add_dependency "foobara-discord-api"
+  spec.add_dependency "foobara-resque-connector"
   spec.add_dependency "foobara-ruby-gems-api"
 
   spec.require_paths = ["lib"]

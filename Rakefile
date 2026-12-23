@@ -12,3 +12,6 @@ task default: [:spec, :rubocop]
 task :environment do
   require_relative "boot"
 end
+
+require "resque/tasks"
+task "resque:work" => :environment
